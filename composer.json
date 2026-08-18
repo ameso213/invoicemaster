@@ -1,0 +1,9 @@
+{
+    "name": "codecash/codecash",
+    "description": "CodeCash - plain PHP receipts, invoices and cash book manager",
+    "require": {
+        "php": ">=8.0",
+        "dompdf/dompdf": "^3.0",
+        "phpoffice/phpword": "^1.2"
+    }
+}
